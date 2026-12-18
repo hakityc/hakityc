@@ -21,8 +21,8 @@ out = ['''<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org
 <style>
 text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;fill:#24292f;font-size:22px;font-weight:600}
 .intro{font-family:"Courier New",monospace;fill:#2469bb;font-size:30px;font-weight:bold}
-.note{font-size:21px;font-weight:400;font-style:italic;fill:#57606a}
-@media(prefers-color-scheme:dark){text{fill:#e6edf3}.intro{fill:#79c0ff}.note{fill:#b1bac4}}
+.note{font-size:23px;font-weight:700}
+@media(prefers-color-scheme:dark){text{fill:#e6edf3}.intro{fill:#79c0ff}}
 @keyframes vanish{to{opacity:0;transform:translateY(-6px) scale(.65)}}
 @keyframes show{from{opacity:0;transform:translateY(6px)}}
 @keyframes pop{0%{opacity:0;transform:scale(.65)}75%{transform:scale(1.06)}100%{transform:scale(1)}}
@@ -74,7 +74,7 @@ logos = re.findall(r'<g transform="translate\([^"]+\)">(.*?)\n</g>', ai, re.S)
 assert len(logos) == 4
 for i, logo in enumerate(logos):
     out.append(f'<g transform="translate({168+i*100} 163) scale(1.75)"><g class="logo" style="animation-delay:{6900+i*360}ms">{logo}</g></g>')
-out.append('''<text class="new note" style="animation-delay:8.4s" text-anchor="middle" x="360" y="311">Turns out I could’ve just waited.</text>
+out.append('''<text class="new note" style="animation-delay:8.4s" text-anchor="middle" x="360" y="311">My tech stack is now a monthly subscription.</text>
 </svg>''')
 svg = '\n'.join(out)
 root = ET.fromstring(svg)
