@@ -9,8 +9,10 @@
   ![Languages](https://skillicons.dev/icons?i=nextjs,bun,deno,rust,go,nestjs&theme=light&perline=10)
 
 ## 🔧 ~~Tools~~
-  ![Tools](https://skillicons.dev/icons?i=git,github,gitlab,vscode,npm,yarn,pnpm,webpack,vite,docker,kubernetes,nginx,jenkins,githubactions,supabase,sentry,figma,postman,obsidian&theme=light&perline=10)
+  ![Tools](https://skillicons.dev/icons?i=git,github,gitlab,vscode,npm,yarn,pnpm,webpack,vite,docker,kubernetes,nginx,jenkins,githubactions,supabase,prisma,sentry,figma,postman,obsidian&theme=light&perline=10)
 
 ## 🧠 All I Need Now
 
 ![OpenAI, Claude, Gemini, DeepSeek](./ai.svg)
+
+*Turns out I could’ve just waited.*
